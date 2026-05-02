@@ -1,0 +1,40 @@
+#outputArea{
+    border: 1px solid red;
+    width: 100%;
+    max-width: 950px;
+    height: 600px;
+}
+#inputArea{
+ border: 1px solid red;
+ width: 98%;
+ max-width: 950px;
+ height: 596px;
+ background-color: transparent;
+}
+
+#submain{
+    display: flex;
+    gap: 10px;
+}
+
+h2{
+    text-align: center;
+}
+
+#main{
+    background-color: 
+    aqua,
+    yellowgreen,
+    tomato;
+    padding: 15px;
+    border-radius: 15px;
+}
+button{
+    padding: 7px;
+    width: 100%;
+    background-color: blueviolet;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-width: 0px;
+    border-radius: 10px;
+}
